@@ -11,8 +11,8 @@ native **HarmonyOS 5.0+** build is published on AppGallery.
 
 - Website: <https://office.lttac.cn/en/>
 - Package name: `cn.lttac.office`
-- Install size: about **3 MB** (arm64 + armeabi-v7a APK: 3,265,561 bytes)
-- Formats: 11 — `.doc .docx .xls .xlsx .csv .ppt .pptx .pdf .epub .md .txt`
+- Install size: about **3.6 MB** (arm64 + armeabi-v7a APK: 3,816,438 bytes)
+- Formats: 25 — `.doc .docx .xls .xlsx .xlsm .csv .ppt .pptx .pdf .epub .mobi .prc .azw .azw3 .chm .svg .tsv .log .json .xml .ini .yaml .yml .md .txt`
 - Google Play: <https://play.google.com/store/apps/details?id=cn.lttac.office>
 - AppGallery (HarmonyOS): <https://appgallery.huawei.com/app/detail?id=cn.lttac.office>
 - Former names: LitePreview, AirReads (the package name never changed)
@@ -74,11 +74,12 @@ single file — it cannot browse the rest of the chat or the file system.
 | Format | Extensions | Notes |
 | --- | --- | --- |
 | Word | `.doc`, `.docx` | original layout or reflowed reading mode, search, outline, text selection |
-| Excel | `.xls`, `.xlsx`, `.csv` | grid and card view, sorting, filters, comments, range copy |
+| Excel | `.xls`, `.xlsx`, `.xlsm`, `.csv`, `.tsv` | grid and card view, sorting, filters, comments, range copy, formatting bar |
 | PowerPoint | `.ppt`, `.pptx` | full-screen slideshow, step animation, speaker-friendly paging |
 | PDF | `.pdf` | auto-crop margins, pinch zoom, watermark and annotation rendering |
-| E-book | `.epub` | continuous-flow rendering, table of contents, adjustable type size |
-| Text | `.md`, `.txt` | Markdown headings, code blocks and tables; real-time reflow on zoom |
+| E-book | `.epub`, `.mobi`, `.azw3`, `.azw`, `.prc` | continuous-flow rendering, table of contents, adjustable type size |
+| Text | `.md`, `.txt`, `.log`, `.json`, `.xml`, `.ini`, `.yaml`, `.yml` | Markdown headings, code blocks and tables; real-time reflow on zoom |
+| Other | `.chm`, `.svg` | offline help files and vector images, rendered locally |
 
 Password-protected Word, Excel, PowerPoint and PDF files open read-only with the password, and the password
 can be remembered per file.
@@ -161,13 +162,13 @@ builds require Android 7.0+ and update automatically; the direct APK covers Andr
 
 ## Version history
 
-The current app version is **1.26.121001** (December 2026). Release binaries are attached to
+The current app version is **1.26.122201** (December 2026). Release binaries are attached to
 [Releases](../../releases) and can trail the website by a few days; <https://office.lttac.cn/en/> always
 carries the newest package together with its SHA-256.
 
-Recent changes: Word reading mode keeps text colour, bold and italics; night inversion for original-layout
-Word; smoother top fade while reading; single-page Word and PDF documents are vertically centred in scroll
-mode.
+Recent changes: spreadsheet editing adds a floating format bar with undo/redo and keyboard shortcuts, header
+tap menus for inserting, freezing and deleting rows and columns, a 2em first-line indent for text documents,
+and an overlay-table-of-contents drawer for the reader.
 
 ## Licence and contact
 
