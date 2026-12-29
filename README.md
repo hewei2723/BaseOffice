@@ -127,8 +127,11 @@ PDFs and text documents support highlight annotations.
 - **Text and Markdown** — TXT extracts its chapter outline automatically; Markdown supports headings, code
   blocks, quotes, tables, footnotes, inline and block LaTeX formulas and local images (Obsidian syntax
   included); edit with a floating syntax bar and split-view live preview on tablets.
-- **Code and config files** — syntax highlighting, line numbers and symbol jumps for source code; CFG, JSON,
-  XML, INI, YAML and similar files open for reading and editing.
+- **Code and config files** — syntax highlighting, line numbers and symbol jumps for Java, Kotlin, C / C++,
+  C#, Objective-C, Python, Go, Rust, Swift, Dart, JavaScript / TypeScript, ArkTS (.ets), PHP, Ruby, Shell,
+  SQL, Lua, Scala, Zig, R and Perl; JSON / JSONC, YAML, TOML, XML, HTML, SVG, Vue, Svelte, XAML, CSS / SCSS /
+  Less, INI / CFG / properties / .env, Markdown, CMake, Makefile, Dockerfile, Protobuf and Diff / Patch open
+  for reading and editing too.
 - **Git repositories** — clone, browse and search files, switch branches, pull, commit and push; warns
   before overwriting local changes and can push conflicts to a new branch.
 - **SVG vector images** — safe offline rendering with external links blocked, lossless pinch zoom, and three
@@ -201,8 +204,10 @@ same folder or a subfolder (Obsidian syntax included). Both can be edited in pla
 preview and a floating syntax bar on tablets; highlights on text and e-books re-anchor by context after the
 file is edited elsewhere.
 
-**Code and config files** get syntax highlighting, line numbers and symbol jumps; `.cfg`, `.json`, `.xml`,
-`.ini`, `.yaml` and `.yml` open for reading and editing. **SVG** images render locally with external
+**Code and config files** get syntax highlighting, line numbers and symbol jumps — Java, Kotlin, C / C++, C#,
+Objective-C, Python, Go, Rust, Swift, Dart, JavaScript / TypeScript, ArkTS, PHP, Ruby, Shell, SQL, Lua,
+Scala, Zig, R and Perl, plus JSON / JSONC, YAML, TOML, XML, HTML, SVG, Vue, Svelte, XAML, plist, CSS / SCSS /
+Less, INI / CFG / properties / .env, Markdown, CMake, Makefile, Dockerfile, Protobuf and Diff / Patch. **SVG** images render locally with external
 requests blocked, lossless pinch zoom and white, transparency-grid or dark backgrounds.
 
 ## Home screen, folders, search and editing
