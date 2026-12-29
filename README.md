@@ -1,9 +1,9 @@
 # BaseOffice — Tiny Doc Reader for Android
 
 > ### [▶ Get BaseOffice on Google Play](https://play.google.com/store/apps/details?id=cn.lttac.office)
-> **3 MB · free · no ads · no login · works offline**
+> **4 MB · free · no ads · no login · works offline**
 
-BaseOffice (Chinese name 轻办公) is a **3 MB offline document reader for Android** that opens Word, Excel,
+BaseOffice (Chinese name 轻办公) is a **4 MB offline document reader for Android** that opens Word, Excel,
 PowerPoint, PDF, EPUB, Markdown and plain-text files **without Microsoft Office, WPS or any other office
 suite installed**. Documents are parsed and rendered on the phone itself — nothing is uploaded, no account
 is needed, and there are no ads. It runs from **Android 5.0** upward, including low-storage phones, and a
@@ -11,7 +11,7 @@ native **HarmonyOS 5.0+** build is published on AppGallery.
 
 - Website: <https://office.lttac.cn/en/>
 - Package name: `cn.lttac.office`
-- Install size: about **3.6 MB** (arm64 + armeabi-v7a APK: 3,816,438 bytes)
+- Install size: about **4.0 MB** (arm64 + armeabi-v7a APK: 4,181,314 bytes, version 1.26.122901)
 - Formats: 25 — `.doc .docx .xls .xlsx .xlsm .csv .ppt .pptx .pdf .epub .mobi .prc .azw .azw3 .chm .svg .tsv .log .json .xml .ini .yaml .yml .md .txt`
 - Google Play: <https://play.google.com/store/apps/details?id=cn.lttac.office>
 - AppGallery (HarmonyOS): <https://appgallery.huawei.com/app/detail?id=cn.lttac.office>
@@ -26,7 +26,8 @@ native **HarmonyOS 5.0+** build is published on AppGallery.
 - [Common questions this reader answers](#common-questions-this-reader-answers)
 - [What it opens](#what-it-opens)
 - [How it handles each format](#how-it-handles-each-format)
-- [Why the download is only 3 MB](#why-the-download-is-only-3-mb)
+- [What it does](#what-it-does)
+- [Why the download is only 4 MB](#why-the-download-is-only-4-mb)
 - [Privacy: offline by design](#privacy-offline-by-design)
 - [Download](#download)
 - [FAQ](#faq)
@@ -69,16 +70,34 @@ read through the system file picker or a “share to” action, parsed locally a
 Tap the file in the chat, choose “Open with” and pick BaseOffice. It receives a one-off read grant for that
 single file — it cannot browse the rest of the chat or the file system.
 
+## What it does
+
+- **25 formats, parsed on the device** — legacy and modern Word, Excel and PowerPoint plus PDF, EPUB,
+  MOBI, AZW3, CHM, SVG and common text or config files; no Office component is involved.
+- **Word** — original-layout and reflowed reading modes, outline, search, paragraph editing, and
+  password-protected DOCX files.
+- **Spreadsheets** — grid and card views, cell editing with a format bar (size, colour, borders,
+  alignment, merge), freeze panes, insert or delete rows and columns, comments, sorting, filtering and
+  range sums.
+- **Slides** — thumbnail picker, pinch-zoom preview, full-screen show with step-by-step animation.
+- **PDF** — outline, full-text search, select and copy in any version, highlight annotations written back
+  to the file, and a dark-paper night mode that keeps images in colour.
+- **E-books and text** — EPUB, MOBI, AZW3, CHM, TXT and Markdown with outline, images, vertical writing
+  and footnotes; syntax highlighting and line numbers for code and config files.
+- **Home and search** — coloured folders, whole-folder import, pin, rename and multi-select move; search
+  covers file names and document text. Code files can be edited, and Git repositories cloned, pulled,
+  committed and pushed.
+
 ## What it opens
 
 | Format | Extensions | Notes |
 | --- | --- | --- |
-| Word | `.doc`, `.docx` | original layout or reflowed reading mode, search, outline, text selection |
-| Excel | `.xls`, `.xlsx`, `.xlsm`, `.csv`, `.tsv` | grid and card view, sorting, filters, comments, range copy, formatting bar |
-| PowerPoint | `.ppt`, `.pptx` | full-screen slideshow, step animation, speaker-friendly paging |
-| PDF | `.pdf` | auto-crop margins, pinch zoom, watermark and annotation rendering |
-| E-book | `.epub`, `.mobi`, `.azw3`, `.azw`, `.prc` | continuous-flow rendering, table of contents, adjustable type size |
-| Text | `.md`, `.txt`, `.log`, `.json`, `.xml`, `.ini`, `.yaml`, `.yml` | Markdown headings, code blocks and tables; real-time reflow on zoom |
+| Word | `.doc`, `.docx` | original layout or reflowed reading mode, search, outline, paragraph editing, password protection |
+| Excel | `.xls`, `.xlsx`, `.xlsm`, `.csv`, `.tsv` | grid and card view, sorting, filters, comments, cell editing and formatting bar |
+| PowerPoint | `.ppt`, `.pptx` | thumbnails, preview zoom, full-screen slideshow, step animation |
+| PDF | `.pdf` | outline, search, select and copy, highlight annotations, auto-crop margins, dark paper |
+| E-book | `.epub`, `.mobi`, `.azw3`, `.azw`, `.prc` | continuous-flow rendering, table of contents, vertical writing, footnotes, adjustable type size |
+| Text | `.md`, `.txt`, `.log`, `.json`, `.xml`, `.ini`, `.yaml`, `.yml` | Markdown tables, footnotes and local images; code syntax highlighting and line numbers; real-time reflow on zoom |
 | Other | `.chm`, `.svg` | offline help files and vector images, rendered locally |
 
 Password-protected Word, Excel, PowerPoint and PDF files open read-only with the password, and the password
@@ -86,28 +105,35 @@ can be remembered per file.
 
 ## How it handles each format
 
-**Word** keeps colours, bold and italics in reading mode, including headings and lists. Original-layout mode
-has a night-inversion switch (black paper, white text) and remembers the setting. Long documents support
-keyword search and jumping through the existing headings.
+**Word** switches between the original layout and a reflowed reading mode that keeps colours, bold and
+italics, headings and lists. The original view has a night-inversion switch (black paper, white text) and
+remembers it. Long-press text to select and edit a paragraph, and save it back; password-protected DOCX
+files open read-only once the password is entered and the password can be remembered per file.
 
-**Excel** is the part people usually ask about on a phone: the card view turns each row into a readable
-block, the grid view keeps row heights, column widths, sorts, multi-value filters, cell comments,
-multi-colour rich text and range copying. Cell background and text colour can be edited and saved.
+**Excel** lets you switch between the grid and a card view that turns each row into a readable block.
+Cells can be edited in place: the format bar covers font size, colour, fill, borders, alignment, wrap and
+merge, with undo and redo; rows and columns can be frozen, inserted or deleted, and comments viewed.
+Sorting, multi-value filters, fuzzy or exact search and range sums are built in.
 
-**PowerPoint** plays `.ppt` and `.pptx` slide by slide, including the older binary format, with step
-animations and full-screen playback.
+**PowerPoint** opens to a thumbnail preview — pinch to zoom in on charts and small type — then presents
+`.ppt` and `.pptx` slide by slide, including the older binary format, with step animations in full screen.
 
-**PDF** changes the reading experience on a small screen: automatic margin cropping enlarges the text,
-pinch-zoom is smooth, and watermarks or annotations are drawn where they belong.
+**PDF** adds outline navigation, keyword search, and text selection in any PDF version: selected text can be
+copied or marked with highlight annotations that are written back to the file (or saved as a copy when the
+original is read-only). A dark-paper mode inverts the page at night while keeping photos in their original
+colours.
 
-**EPUB / Markdown / TXT** use a continuous-flow renderer rather than page images, so font size changes
-re-layout instantly and a long article keeps its place when reopened.
+**EPUB / MOBI / AZW3 / Markdown / TXT** use a continuous-flow renderer rather than page images, so font
+size changes re-layout instantly and a long article keeps its place when reopened. E-books support vertical
+writing, footnotes and images; Markdown supports tables, footnotes and local images. Code and config files
+get syntax highlighting with line numbers, and the reading background can be warm paper, eye-care, light
+grey or black.
 
-## Why the download is only 3 MB
+## Why the download is only 4 MB
 
 There is no WebView, no Chromium, no PDF.js and no office runtime inside the APK. Word, Excel and PowerPoint
 are handled by three small C++ engines, PDF by a fourth, and the Kotlin layer only draws the result. That is
-why the package stays around 3 MB, cold start is fast, and the reader runs comfortably on 1 GB devices.
+why the package stays around 4 MB, cold start is fast, and the reader runs comfortably on 1 GB devices.
 
 ## Privacy: offline by design
 
@@ -144,9 +170,10 @@ APKs are signed with `CN=hewei2723, OU=lttac` and installed over an older build 
 **Does it need internet?** No. Opening, searching and rendering all work offline; the network is only used
 for the optional update check.
 
-**Does it replace Office for editing?** No. It is a reader with light editing — Word text, colour and font
-size, and Excel cell colours can be changed and saved. Creating complex formulas or documents belongs on a
-desktop.
+**Does it replace Office for editing?** Not for heavy work. It reads every format and edits lightly: Word
+paragraph text, colour and size, and spreadsheet cells with font size, colour, borders, alignment, merge,
+frozen rows and columns, inserted or deleted rows and columns. Creating complex formulas or documents
+belongs on a desktop.
 
 **Does it upload my files?** No. There is no upload path in the app.
 
@@ -162,16 +189,18 @@ builds require Android 7.0+ and update automatically; the direct APK covers Andr
 
 ## Version history
 
-The current app version is **1.26.122201** (December 2026). Release binaries are attached to
+The current app version is **1.26.122901** (December 2026). Release binaries are attached to
 [Releases](../../releases) and can trail the website by a few days; <https://office.lttac.cn/en/> always
 carries the newest package together with its SHA-256.
 
-Recent changes: spreadsheet editing adds a floating format bar with undo/redo and keyboard shortcuts, header
-tap menus for inserting, freezing and deleting rows and columns, a 2em first-line indent for text documents,
-and an overlay-table-of-contents drawer for the reader.
+Recent changes: the home screen was redesigned around Recent, Folders and Categories navigations, with
+coloured folders, whole-folder import and multi-select moves; code files can be read and edited with syntax
+highlighting, line numbers and symbol jumps; Git repositories can be cloned, pulled, committed and pushed;
+Markdown shows local images; and new warm-paper, eye-care and light-grey reading backgrounds were added.
 
 ## Licence and contact
 
-BaseOffice is free to use. The engines are original implementations written against publicly documented
-format specifications. Contact: hewei2723@qq.com ·
-<https://office.lttac.cn/en/>
+BaseOffice is free to use and closed-source; the document engines are original implementations written
+against publicly documented format specifications. Third-party components shipped in the app: Lucide Icons
+(ISC), miniz (MIT), pugixml (MIT), AndroidX and Jetpack Compose (Apache 2.0), Firebase Analytics (Apache 2.0).
+Contact: hewei2723@qq.com · <https://office.lttac.cn/en/>
