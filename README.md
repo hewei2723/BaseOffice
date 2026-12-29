@@ -3,7 +3,7 @@
 > ### [▶ Get BaseOffice on Google Play](https://play.google.com/store/apps/details?id=cn.lttac.office)
 > **4 MB · free · no ads · no login · works offline**
 
-BaseOffice (Chinese name 轻办公) is a **4 MB offline document reader and light editor for Android** that
+BaseOffice (Chinese name 轻办公) is a **4 MB offline document and code reader with light editing for Android** that
 opens Word, Excel, PowerPoint, PDF, EPUB, MOBI, CHM, SVG, source code and config files **without Microsoft
 Office, WPS or any other office suite installed**. Documents are parsed and rendered on the phone itself —
 nothing is uploaded, no account is needed, and there are no ads. It runs from **Android 5.0** upward,
